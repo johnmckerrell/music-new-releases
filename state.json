@@ -1,6 +1,10 @@
 {
-  "lastHash": "0a71b2c0c7ce8e456001aae1f548707b3638f168df8c760b7351d402a4190e40",
+  "lastHash": "adab520f22163fd03de9d564ae50b511062eb2d4fad4e66f560018448c3a71df",
   "history": [
+    {
+      "detectedAt": "2026-11-27T01:15:26Z",
+      "weekOf": "2026-11-27"
+    },
     {
       "detectedAt": "2026-11-19T23:59:48Z",
       "weekOf": "2026-11-20"
